@@ -1,0 +1,6 @@
+{
+  "name": "Aura domu HACS test",
+  "filename": "aura-domu.js",
+  "render_readme": false,
+  "homeassistant": "2026.11.0"
+}
